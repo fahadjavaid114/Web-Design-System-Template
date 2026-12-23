@@ -3072,7 +3072,9 @@
         
         /* This CSS framework now contains comprehensive styles for a complete web project */
         
-    </style>
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after {animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;} }
+:focus-visible{outline:3px solid #0052a3;outline-offset:2px}
+</style>
 </head>
 <body>
 
@@ -3699,9 +3701,9 @@
                 <div class="col-md-4 mb-4">
                     <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Components</a></li>
-                        <li><a href="#">Support</a></li>
+                        <li><span>Documentation (example)</span></li>
+                        <li><span>Components (example)</span></li>
+                        <li><span>Support (example)</span></li>
                     </ul>
                 </div>
                 <div class="col-md-4 mb-4">
