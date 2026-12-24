@@ -1,10 +1,17 @@
 # Web Design System Template
 
+**Live demo:** [https://fahadjavaid114.github.io/Web-Design-System-Template/](https://fahadjavaid114.github.io/Web-Design-System-Template/)
+
 Fahad Javaid originally created this project as a Web Technologies course exercise. Standalone HTML and CSS component gallery with typography, buttons, cards, forms, badges, tables, progress bars, layout utilities and visual examples.
 
-**Live demo:** [Open on GitHub Pages](https://fahadjavaid114.github.io/Web-Design-System-Template/)
+## Local run setup
 
-## Run locally
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Web-Design-System-Template.git
+cd Web-Design-System-Template
+```
 
 Open `index.html` in a modern browser. No build step is needed for local use.
 
